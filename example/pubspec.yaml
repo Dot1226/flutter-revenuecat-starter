@@ -1,0 +1,18 @@
+name: flutter_revenuecat_example
+description: Example app demonstrating flutter-revenuecat-starter golden path.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  purchases_flutter: ^7.0.0
+  flutter_revenuecat_starter:
+    path: ../
+
+flutter:
+  uses-material-design: true
